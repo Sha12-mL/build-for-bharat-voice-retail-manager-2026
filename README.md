@@ -107,11 +107,8 @@ Voice Retail Manager aims to reduce manual work and help small shop owners manag
 
 ## Hackathon
 
-**Event:**  India Voice First Hackathon 2026  ### Organized by
-Scaler
-
-### In Collaboration with
-Wispr Flow
+**Event:**  India Voice First Hackathon 2026  Organized by
+Scaler In Collaboration with Wispr Flow
 
 **Project:** AI-Powered Voice-Enabled Smart Retail Management System
 
