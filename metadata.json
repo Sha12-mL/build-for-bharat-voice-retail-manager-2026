@@ -1,0 +1,6 @@
+{
+  "name": "Voice Kirana — My Grocery Store",
+  "description": "Bilingual Kannada & English voice-first POS, inventory, and khata ledger application for neighborhood Kirana grocery stores.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

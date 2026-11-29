@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "tertiary": "#006b2f", "surface-dim": "#d8dadc", "on-error": "#ffffff", "surface-container-lowest": "#ffffff", "surface-container-highest": "#e0e3e5", "surface-container-high": "#e6e8ea", "on-secondary-container": "#586377", "tertiary-fixed-dim": "#79db8d", "secondary": "#545f73", "background": "#f7f9fb", "inverse-surface": "#2d3133", "secondary-fixed": "#d8e3fb", "primary-container": "#cd4700", "primary-fixed": "#ffdbcf", "inverse-on-surface": "#eff1f3", "secondary-fixed-dim": "#bcc7de", "on-tertiary-container": "#f7fff3", "on-primary-fixed": "#380d00", "on-primary-fixed-variant": "#802a00", "surface-container-low": "#f2f4f6", "on-secondary-fixed": "#111c2d", "inverse-primary": "#ffb59a", "surface-container": "#eceef0", "on-surface-variant": "#5a4138", "on-secondary-fixed-variant": "#3c475a", "outline": "#8f7066", "surface-tint": "#a83900", "tertiary-fixed": "#95f8a7", "on-primary-container": "#fffbff", "secondary-container": "#d5e0f8", "on-secondary": "#ffffff", "surface-bright": "#f7f9fb", "on-error-container": "#93000a", "surface-variant": "#e0e3e5", "primary": "#a43700", "error": "#ba1a1a", "on-tertiary": "#ffffff", "outline-variant": "#e3bfb2", "on-primary": "#ffffff", "on-background": "#191c1e", "on-tertiary-fixed-variant": "#005323", "on-surface": "#191c1e", "primary-fixed-dim": "#ffb59a", "on-tertiary-fixed": "#00210a", "error-container": "#ffdad6", "surface": "#f7f9fb", "tertiary-container": "#1e8642" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-sm": "0.5rem", "gutter-tablet": "1.25rem", "gutter-desktop": "1.5rem", "gutter": "1rem", "margin-desktop": "2rem", "margin": "1rem", "space-lg": "1.5rem", "space-xs": "0.25rem", "space-md": "1rem", "margin-tablet": "1.5rem", "space-xl": "2rem" }, "fontFamily": { "label-md": ["Noto Sans"], "headline-lg-mobile": ["Noto Sans"], "currency-display-mobile": ["Noto Sans"], "headline-lg": ["Noto Sans"], "title-md": ["Noto Sans"], "headline-xl": ["Noto Sans"], "headline-xl-mobile": ["Noto Sans"], "label-lg": ["Noto Sans"], "body-md": ["Noto Sans"], "body-lg": ["Noto Sans"], "currency-display": ["Noto Sans"] }, "fontSize": { "label-md": ["14px", { "lineHeight": "20px", "fontWeight": "600" }], "headline-lg-mobile": ["22px", { "lineHeight": "30px", "fontWeight": "700" }], "currency-display-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "800" }], "headline-lg": ["24px", { "lineHeight": "32px", "fontWeight": "700" }], "title-md": ["20px", { "lineHeight": "28px", "fontWeight": "600" }], "headline-xl": ["32px", { "lineHeight": "40px", "fontWeight": "700" }], "headline-xl-mobile": ["26px", { "lineHeight": "34px", "fontWeight": "700" }], "label-lg": ["16px", { "lineHeight": "22px", "letterSpacing": "0.5px", "fontWeight": "700" }], "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "500" }], "currency-display": ["36px", { "lineHeight": "44px", "fontWeight": "800" }] } } } };</script><style>@layer base{html,body{width:100vw;margin:0;padding:0;font-family:'Noto Sans',sans-serif;}body{overscroll-behavior:none;background-color:#f7f9fb;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="h-16 px-gutter flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0"><button class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface active:bg-surface-container-high transition-colors" onclick="history.back()"><span class="material-symbols-outlined text-[24px]">arrow_back</span></button><img alt="Voice Kirana Logo" class="h-7 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrDcolBpmcvVyV-tsReql-eFtj59G4Lvf7TV2UKc88SjzXMi3jCBL52N79DgZon8WfRHwWiqKuzWC0BIKtg6eq2Kf7mt0z8eXRTD1q7dS-Xr-sPX5DNAvlLbAYzeiHMXJZEX_Wgh1qjxGRjQ9VIkagLJuu1EBFibpUWuQz9ipr5Mt0AR4DwA-uA9C03LvVi20aOuOSf1NAo5MHk0-qsqX0YNtPtQL7CfZFkL6RTZIAeKuA"/><h1 class="font-title-md text-title-md text-on-surface truncate">Voice Assistant Session</h1></div><div class="flex items-center gap-space-sm"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9f-1k4qHSmOoFC5DZce8diH68lHdEoJTcDTcSzAJZUopyZ9vIGDyIm82BJ3QtmbhgHPja-sIgv4DxKVlaiEM3WD4lsg5uHGBnOFhyyI1VaMHD9etEFBw7M9w73KV2lc4oEeGXnV6e8PalaEYMPWpDfYkVu5ZupmcqWNAaNnNC7Nb6StYdWfndgDIlYaCJ2AJZMLLOGs-vwnTZ4rf8PIXuDJSUMP-p9svEofkMenWi"/></div></div></header><main class="flex flex-col relative w-full px-gutter pt-16 pb-safe bg-surface min-h-screen"><div class="flex flex-col w-full pb-8 space-y-4">
+<!-- Connection & Session Status Strip -->
+<div class="flex items-center justify-between bg-surface-container px-space-md py-space-sm rounded-xl shadow-sm">
+<div class="flex items-center gap-space-sm">
+<div class="relative flex items-center justify-center w-3 h-3">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-tertiary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-tertiary"></span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface">ಸಕ್ರಿಯವಾಗಿದೆ • AI Connected</span>
+<span class="font-body-md text-label-md text-secondary">ಧ್ವನಿ ಮಾದರಿ: ಕಿರಾಣಿ v2.4 (Kirana Engine)</span>
+</div>
+</div>
+<!-- Script / Language Pills -->
+<div class="flex items-center gap-1 bg-surface-container-high p-1 rounded-full">
+<span class="px-2.5 py-0.5 rounded-full bg-inverse-surface text-inverse-on-surface font-label-md text-label-md">ಕನ್ನಡ</span>
+<span class="px-2.5 py-0.5 rounded-full text-secondary font-label-md text-label-md">English</span>
+</div>
+</div>
+<!-- Hero Voice Mic & Dynamic Visualizer Section -->
+<div class="relative overflow-hidden rounded-xl bg-surface-container-lowest p-space-md shadow-md flex flex-col items-center text-center">
+<!-- Visual background accent -->
+<div class="absolute -top-16 -left-16 w-44 h-44 rounded-full bg-primary-fixed opacity-40 blur-2xl pointer-events-none"></div>
+<div class="absolute -bottom-16 -right-16 w-44 h-44 rounded-full bg-tertiary-fixed opacity-30 blur-2xl pointer-events-none"></div>
+<!-- Mode Badge -->
+<div class="inline-flex items-center gap-space-xs bg-primary-fixed px-3 py-1 rounded-full text-on-primary-fixed mb-space-md">
+<span class="material-symbols-outlined text-[16px]">translate</span>
+<span class="font-label-md text-label-md">Kannada + English Mix Active</span>
+</div>
+<!-- Glowing Concentric Wave Voice Target -->
+<div class="relative my-2 flex items-center justify-center">
+<!-- Outer Acoustic Halo (Saffron pulse) -->
+<div class="absolute w-36 h-36 rounded-full bg-primary-container/20 animate-ping duration-1000"></div>
+<!-- Middle Glow Ring (Green harmony) -->
+<div class="absolute w-32 h-32 rounded-full bg-tertiary-container/15 animate-pulse duration-700"></div>
+<!-- Main Central Visualizer Dial / Button -->
+<button class="relative z-10 w-[104px] h-[104px] rounded-full bg-primary-container text-on-primary flex flex-col items-center justify-center shadow-xl active:scale-95 transition-transform duration-150" id="micButton" onclick="toggleListeningState()">
+<span class="material-symbols-outlined text-[48px]" style="font-variation-settings: 'FILL' 1;">mic</span>
+<div class="absolute -top-1 -right-1 w-5 h-5 rounded-full bg-tertiary border-2 border-surface-container-lowest flex items-center justify-center">
+<span class="w-2 h-2 rounded-full bg-on-tertiary"></span>
+</div>
+</button>
+</div>
+<!-- Live Ambient Waveform Indicator -->
+<div class="flex items-center justify-center gap-1.5 h-8 my-space-sm" id="waveBars">
+<span class="w-1.5 h-3 bg-primary rounded-full animate-bounce" style="animation-delay: 0.1s"></span>
+<span class="w-1.5 h-6 bg-primary rounded-full animate-bounce" style="animation-delay: 0.25s"></span>
+<span class="w-1.5 h-8 bg-tertiary rounded-full animate-bounce" style="animation-delay: 0.15s"></span>
+<span class="w-1.5 h-5 bg-primary rounded-full animate-bounce" style="animation-delay: 0.3s"></span>
+<span class="w-1.5 h-7 bg-tertiary rounded-full animate-bounce" style="animation-delay: 0.05s"></span>
+<span class="w-1.5 h-4 bg-primary rounded-full animate-bounce" style="animation-delay: 0.2s"></span>
+</div>
+<div class="flex flex-col items-center">
+<span class="font-headline-lg-mobile text-headline-lg-mobile text-primary font-bold" id="listeningStatus">ಆಲಿಸುತ್ತಿದೆ... / Listening</span>
+<p class="font-body-md text-label-md text-secondary mt-0.5">ಸ್ಪಷ್ಟವಾಗಿ ಮಾತನಾಡಿ - ಬೆಲೆ, ವಸ್ತು ಅಥವಾ ಲೆಕ್ಕ ಕೇಳಿ</p>
+</div>
+</div>
+<!-- Quick Voice Shortcut Prompts (Shopkeeper friendly pills) -->
+<div class="flex flex-col space-y-2">
+<div class="flex items-center justify-between px-1">
+<span class="font-label-md text-label-md text-on-surface font-bold">ತ್ವರಿತ ಸಲಹೆಗಳು • Quick Prompts</span>
+<span class="font-label-md text-label-md text-primary">ಟ್ಯಾಪ್ ಮಾಡಿ ಮಾತನಾಡಿ</span>
+</div>
+<div class="flex overflow-x-auto gap-space-sm pb-1 -mx-gutter px-gutter no-scrollbar">
+<button class="flex-shrink-0 flex items-center gap-1.5 bg-surface-container-lowest px-3.5 py-2.5 rounded-full shadow-sm active:bg-surface-container-high transition-colors" onclick="injectPrompt('2 kilo rice add maadu')">
+<span class="material-symbols-outlined text-primary text-[18px]">record_voice_over</span>
+<span class="font-body-lg text-label-md text-on-surface">"2 kilo rice add maadu"</span>
+</button>
+<button class="flex-shrink-0 flex items-center gap-1.5 bg-surface-container-lowest px-3.5 py-2.5 rounded-full shadow-sm active:bg-surface-container-high transition-colors" onclick="injectPrompt('Show today\'s sales')">
+<span class="material-symbols-outlined text-primary text-[18px]">query_stats</span>
+<span class="font-body-lg text-label-md text-on-surface">"Show today's sales"</span>
+</button>
+<button class="flex-shrink-0 flex items-center gap-1.5 bg-surface-container-lowest px-3.5 py-2.5 rounded-full shadow-sm active:bg-surface-container-high transition-colors" onclick="injectPrompt('Sugar stock eshtide?')">
+<span class="material-symbols-outlined text-primary text-[18px]">inventory_2</span>
+<span class="font-body-lg text-label-md text-on-surface">"Sugar stock eshtide?"</span>
+</button>
+<button class="flex-shrink-0 flex items-center gap-1.5 bg-surface-container-lowest px-3.5 py-2.5 rounded-full shadow-sm active:bg-surface-container-high transition-colors" onclick="injectPrompt('ಇವತ್ತಿನ ಮಾರಾಟ ಎಷ್ಟು?')">
+<span class="material-symbols-outlined text-primary text-[18px]">currency_rupee</span>
+<span class="font-body-lg text-label-md text-on-surface">"ಇವತ್ತಿನ ಮಾರಾಟ ಎಷ್ಟು?"</span>
+</button>
+<button class="flex-shrink-0 flex items-center gap-1.5 bg-surface-container-lowest px-3.5 py-2.5 rounded-full shadow-sm active:bg-surface-container-high transition-colors" onclick="injectPrompt('1 packet oil add maadu')">
+<span class="material-symbols-outlined text-primary text-[18px]">add_shopping_cart</span>
+<span class="font-body-lg text-label-md text-on-surface">"1 packet oil add maadu"</span>
+</button>
+</div>
+</div>
+<!-- Live Conversation & Recognized Voice Commands Stream -->
+<div class="flex flex-col space-y-3 pt-1">
+<div class="flex items-center justify-between px-1">
+<span class="font-label-md text-label-md text-secondary uppercase tracking-wider">ಧ್ವನಿ ಸಂಭಾಷಣೆ ಲಾಗ್ • Live Conversation Stream</span>
+<span class="font-label-md text-label-md text-tertiary flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span> ಆಟೋ-ಸಿಂಕ್
+      </span>
+</div>
+<!-- Bubble Item 1: Item Addition -->
+<div class="flex flex-col space-y-2 bg-surface-container-lowest p-space-md rounded-xl shadow-sm">
+<!-- User speech transcript -->
+<div class="flex items-start justify-end gap-2">
+<div class="bg-primary-fixed text-on-primary-fixed px-3.5 py-2 rounded-2xl rounded-tr-none max-w-[85%] shadow-sm">
+<p class="font-body-lg text-body-lg font-semibold">"2 kilo rice add maadu"</p>
+<span class="font-label-md text-label-md text-on-primary-fixed-variant opacity-80 block text-right mt-0.5">೧೦:೪೨ AM • Voice Input</span>
+</div>
+<div class="w-8 h-8 rounded-full bg-surface-container-highest flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">person</span>
+</div>
+</div>
+<!-- Assistant response card -->
+<div class="flex items-start gap-2 pt-1">
+<div class="w-8 h-8 rounded-full bg-tertiary-container text-on-tertiary-container flex items-center justify-center flex-shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[18px]">storefront</span>
+</div>
+<div class="bg-surface-container-low text-on-surface p-3.5 rounded-2xl rounded-tl-none w-full shadow-sm">
+<div class="flex items-center gap-1.5 text-tertiary font-label-md text-label-md mb-1">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+<span>ಬಿಲ್‌ಗೆ ಸೇರಿಸಲಾಗಿದೆ (Added to Bill)</span>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface">
+            ಸೋನಾ ಮಸೂರಿ ಅಕ್ಕಿ <strong class="font-bold">2 ಕೆಜಿ</strong> (<span class="font-bold text-primary">₹104</span>) ಬಿಲ್‌ಗೆ ಯಶಸ್ವಿಯಾಗಿ ಸೇರಿಸಲಾಗಿದೆ.
+          </p>
+<!-- Mini Receipt Tag -->
+<div class="mt-2.5 pt-2 flex items-center justify-between bg-surface-container px-3 py-2 rounded-lg">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">shopping_bag</span>
+<span class="font-label-md text-label-md text-on-surface">Sona Masoori Rice (2kg)</span>
+</div>
+<span class="font-title-md text-title-md text-primary font-bold">₹104.00</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Bubble Item 2: Stock Check Query -->
+<div class="flex flex-col space-y-2 bg-surface-container-lowest p-space-md rounded-xl shadow-sm">
+<!-- User speech transcript -->
+<div class="flex items-start justify-end gap-2">
+<div class="bg-primary-fixed text-on-primary-fixed px-3.5 py-2 rounded-2xl rounded-tr-none max-w-[85%] shadow-sm">
+<p class="font-body-lg text-body-lg font-semibold">"Sugar stock eshtide? / ಸಕ್ಕರೆ ಸ್ಟಾಕ್ ಎಷ್ಟಿದೆ?"</p>
+<span class="font-label-md text-label-md text-on-primary-fixed-variant opacity-80 block text-right mt-0.5">೧೦:೪೩ AM • Voice Input</span>
+</div>
+<div class="w-8 h-8 rounded-full bg-surface-container-highest flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">person</span>
+</div>
+</div>
+<!-- Assistant response card -->
+<div class="flex items-start gap-2 pt-1">
+<div class="w-8 h-8 rounded-full bg-tertiary-container text-on-tertiary-container flex items-center justify-center flex-shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[18px]">inventory_2</span>
+</div>
+<div class="bg-surface-container-low text-on-surface p-3.5 rounded-2xl rounded-tl-none w-full shadow-sm">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-md text-label-md text-secondary">ದಾಸ್ತಾನು ಮಾಹಿತಿ (Stock Inquiry)</span>
+<span class="px-2 py-0.5 rounded-md bg-tertiary-fixed text-on-tertiary-fixed font-label-md text-label-md">ಲಭ್ಯವಿದೆ / In Stock</span>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface">
+            ಸಕ್ಕರೆ ದಾಸ್ತಾನು <strong class="font-bold text-tertiary">18 ಕೆಜಿ</strong> ಲಭ್ಯವಿದೆ (White Sugar stock is 18 kg). ಚಿಲ್ಲರೆ ಮಾರಾಟ ಬೆಲೆ <strong class="font-bold">₹48/kg</strong>.
+          </p>
+<!-- Stock level meter -->
+<div class="mt-2.5 flex flex-col space-y-1">
+<div class="flex justify-between font-label-md text-label-md text-secondary">
+<span>ಮಹಾಗೋದಾಮು ಸಾಮರ್ಥ್ಯ: 50 ಕೆಜಿ</span>
+<span class="font-bold text-on-surface">18 kg ಉಳಿದಿದೆ</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-highest overflow-hidden">
+<div class="h-full bg-tertiary rounded-full" style="width: 36%;"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Bubble Item 3: Daily Sales Audit -->
+<div class="flex flex-col space-y-2 bg-surface-container-lowest p-space-md rounded-xl shadow-sm">
+<!-- User speech transcript -->
+<div class="flex items-start justify-end gap-2">
+<div class="bg-primary-fixed text-on-primary-fixed px-3.5 py-2 rounded-2xl rounded-tr-none max-w-[85%] shadow-sm">
+<p class="font-body-lg text-body-lg font-semibold">"ಇವತ್ತಿನ ಮಾರಾಟ ಎಷ್ಟು? / Show today's sales"</p>
+<span class="font-label-md text-label-md text-on-primary-fixed-variant opacity-80 block text-right mt-0.5">೧೦:೪೪ AM • Voice Input</span>
+</div>
+<div class="w-8 h-8 rounded-full bg-surface-container-highest flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">person</span>
+</div>
+</div>
+<!-- Assistant response card -->
+<div class="flex items-start gap-2 pt-1">
+<div class="w-8 h-8 rounded-full bg-tertiary-container text-on-tertiary-container flex items-center justify-center flex-shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[18px]">point_of_sale</span>
+</div>
+<div class="bg-surface-container-low text-on-surface p-3.5 rounded-2xl rounded-tl-none w-full shadow-sm">
+<span class="font-label-md text-label-md text-secondary block mb-1">ದೈನಂದಿನ ವರದಿ (Daily Sales Snapshot)</span>
+<p class="font-body-lg text-body-lg text-on-surface mb-2">
+            ಇಂದಿನ ಒಟ್ಟು ಮಾರಾಟ <strong class="font-bold text-primary">₹3,450</strong> (12 ಬಿಲ್‌ಗಳು ಪೂರ್ಣಗೊಂಡಿವೆ). Today's sales ₹3,450.
+          </p>
+<!-- Micro Analytics Snapshot -->
+<div class="grid grid-cols-2 gap-2 mt-2 pt-2 bg-surface-container-lowest p-2.5 rounded-xl">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-secondary">ನಗದು (Cash)</span>
+<span class="font-title-md text-title-md font-bold text-on-surface">₹2,100</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-secondary">UPI / ಆನ್‌ಲೈನ್</span>
+<span class="font-title-md text-title-md font-bold text-tertiary">₹1,350</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Counter Summary Floating Bar -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-md flex items-center justify-between mt-2">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-xl bg-primary-fixed flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[28px]">receipt_long</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-secondary">ಚಾಲ್ತಿ ಬಿಲ್ ಮೊತ್ತ (Live Bill)</span>
+<span class="font-currency-display-mobile text-currency-display-mobile text-primary leading-tight">₹ 104.00</span>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<span class="font-label-md text-label-md text-on-surface font-bold">1 ವಸ್ತು (Item)</span>
+<span class="font-label-md text-label-md text-tertiary font-semibold">ಸಂಪಾದಿಸಲು ಸಿದ್ಧ</span>
+</div>
+</div>
+<!-- Primary Bottom Action Controls (Thumb-Zone Priority) -->
+<div class="flex flex-col space-y-2.5 pt-2">
+<!-- Stop / Complete Done Speaking Button -->
+<button class="w-full h-14 bg-primary-container text-on-primary rounded-xl font-label-lg text-label-lg flex items-center justify-center gap-2 shadow-lg active:translate-y-0.5 transition-all" onclick="finishSpeakingSession()">
+<span class="material-symbols-outlined text-[24px]">done_all</span>
+<span>ಮಾತನಾಡುವುದು ಮುಗಿಯಿತು / Done Speaking</span>
+</button>
+<!-- Secondary Action: Start Fresh Bill -->
+<button class="w-full h-14 bg-surface-container-lowest text-on-surface rounded-xl font-label-lg text-label-lg flex items-center justify-center gap-2 shadow-sm active:bg-surface-container transition-colors" onclick="resetFreshBill()">
+<span class="material-symbols-outlined text-secondary text-[24px]">note_add</span>
+<span class="text-secondary font-bold">ಹೊಸ ಬಿಲ್ ಆರಂಭಿಸಿ / Start Fresh Bill</span>
+</button>
+</div>
+</div>
+<script>
+  let isListening = true;
+
+  function toggleListeningState() {
+    const statusText = document.getElementById('listeningStatus');
+    const waveBars = document.getElementById('waveBars');
+    const micBtn = document.getElementById('micButton');
+
+    isListening = !isListening;
+
+    if (isListening) {
+      statusText.innerHTML = "ಆಲಿಸುತ್ತಿದೆ... / Listening";
+      statusText.className = "font-headline-lg-mobile text-headline-lg-mobile text-primary font-bold";
+      waveBars.style.opacity = '1';
+      micBtn.classList.remove('bg-secondary');
+      micBtn.classList.add('bg-primary-container');
+    } else {
+      statusText.innerHTML = "ವಿರಾಮಗೊಳಿಸಲಾಗಿದೆ / Paused";
+      statusText.className = "font-headline-lg-mobile text-headline-lg-mobile text-secondary font-bold";
+      waveBars.style.opacity = '0.2';
+      micBtn.classList.remove('bg-primary-container');
+      micBtn.classList.add('bg-secondary');
+    }
+  }
+
+  function injectPrompt(promptText) {
+    const statusText = document.getElementById('listeningStatus');
+    statusText.innerText = "ಸ್ವೀಕರಿಸಲಾಗಿದೆ: " + promptText;
+    
+    // Brief tactile animation response
+    setTimeout(() => {
+      statusText.innerText = "ಆಲಿಸುತ್ತಿದೆ... / Listening";
+    }, 2000);
+  }
+
+  function finishSpeakingSession() {
+    const statusText = document.getElementById('listeningStatus');
+    statusText.innerText = "ಲೆಕ್ಕಾಚಾರ ಪೂರ್ಣಗೊಂಡಿದೆ! (Saved)";
+    setTimeout(() => {
+      statusText.innerText = "ಆಲಿಸುತ್ತಿದೆ... / Listening";
+    }, 1800);
+  }
+
+  function resetFreshBill() {
+    const statusText = document.getElementById('listeningStatus');
+    statusText.innerText = "ಹೊಸ ಬಿಲ್ ಪ್ರಾರಂಭವಾಗಿದೆ (New Bill Ready)";
+    setTimeout(() => {
+      statusText.innerText = "ಆಲಿಸುತ್ತಿದೆ... / Listening";
+    }, 1800);
+  }
+</script></main></body></html>
