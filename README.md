@@ -107,7 +107,7 @@ Voice Retail Manager aims to reduce manual work and help small shop owners manag
 
 ## Hackathon
 
-**Event:** Build for Bharat Hackathon 2026
+**Event:**  India Voice First Hackathon 2026
 
 **Project:** AI-Powered Voice-Enabled Smart Retail Management System
 
