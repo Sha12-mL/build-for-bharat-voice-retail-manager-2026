@@ -120,12 +120,6 @@ docker compose down
 
 Configure a valid Gemini API key in the Docker environment before using AI-powered features.
 
-## AI Studio
-
-Original application developed using Google AI Studio:
-
-https://ai.studio/apps/84c6d5c5-7c53-43f3-901f-e405b02c2fb8
-
 ## Hackathon
 
 **India Voice-First AI Hackathon 2026**
